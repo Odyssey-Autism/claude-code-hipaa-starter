@@ -1,0 +1,18 @@
+{
+  "_comment": "Wires the PHI-dump hook to run before every shell tool call. Uses the portable Python hook by default. On Windows-only setups you may swap the command for the PowerShell twin (see the commented line). Run ONE, not both.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Shell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/block_phi_dump.py\""
+          }
+        ]
+      }
+    ]
+  },
+  "_windows_powershell_alternative": "Replace the command above with: powershell -NoProfile -ExecutionPolicy Bypass -File \"$CLAUDE_PROJECT_DIR/.claude/hooks/block_phi_dump.ps1\"",
+  "_note": "If `python` is not on PATH (common on macOS), use `python3`. Verify the hook is loaded with `/hooks` inside Claude Code."
+}

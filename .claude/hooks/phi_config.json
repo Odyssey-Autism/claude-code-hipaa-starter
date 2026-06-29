@@ -1,0 +1,56 @@
+{
+  "_comment": "Config for the PHI-dump hook. Edit THIS file to adapt the hook to your systems — no code changes needed. The hook (block_phi_dump.py / .ps1) reads this at runtime.",
+
+  "tool_names": ["Bash", "PowerShell", "Shell"],
+
+  "_phi_file_patterns_comment": "Case-insensitive regexes matched against the command string. Name the export files your billing/EHR/PMS system produces. If a command references one of these AND looks like a raw dump (below), it is blocked unless de-id is used.",
+  "phi_file_patterns": [
+    "claim[ _]?service[ _]?lines",
+    "claims?[ _-]?export",
+    "claims?.*\\.(csv|xlsx|xls)",
+    "encounters?",
+    "billing_\\d{4}-\\d{2}-\\d{2}",
+    "appointments?",
+    "patient[ _-]?roster",
+    "patient[ _-]?list",
+    "\\beligibility\\b",
+    "phi.*\\.(csv|xlsx|xls)",
+    "export.*\\.(csv|xlsx|xls)"
+  ],
+
+  "_dump_patterns_comment": "Raw-read patterns that would surface identifier columns. Covers shell file viewers and the common pandas/csv/openpyxl read calls.",
+  "dump_patterns": [
+    "row\\.items\\(\\)",
+    "print\\(row",
+    "pprint\\(row",
+    "for\\s+\\w+\\s*,\\s*\\w+\\s+in\\s+row",
+    "\\.head\\(",
+    "\\.sample\\(",
+    "\\.tail\\(",
+    "\\.iloc",
+    "\\.loc\\[",
+    "\\bcat\\s+",
+    "Get-Content",
+    "Import-Csv",
+    "\\bhead\\s+-",
+    "\\btail\\s+-",
+    "\\bmore\\s+",
+    "\\bless\\s+",
+    "csv\\.reader",
+    "csv\\.DictReader",
+    "pd\\.read_csv",
+    "pd\\.read_excel",
+    "load_workbook",
+    "openpyxl"
+  ],
+
+  "_allow_tokens_comment": "If the command contains any of these, it is ALLOWED — it means de-identification is in play. Add the de-id helper symbols AND the names of audited entry-point scripts you have personally verified call deidentify() at ingestion. 'HIPAA-EXEMPT' is the explicit per-command escape hatch.",
+  "allow_tokens": [
+    "deidentify",
+    "from deid",
+    "import deid",
+    "to_hipaa_initials",
+    "billing_dashboard.py",
+    "HIPAA-EXEMPT"
+  ]
+}

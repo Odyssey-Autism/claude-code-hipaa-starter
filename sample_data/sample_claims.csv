@@ -1,0 +1,30 @@
+Patient Name,Payor,Service Code,Date of Service,Billed Amount,Allowed Amount,Paid Amount,Denial Reason
+Jordan Avery,Northstar Health,97153,2026-05-04,120.00,95.00,95.00,
+Jordan Avery,Northstar Health,97153,2026-05-05,120.00,95.00,0.00,CO-197 missing authorization
+Jordan Avery,Northstar Health,97153,2026-05-06,120.00,95.00,0.00,CO-197 missing authorization
+Jordan Avery,Northstar Health,97155,2026-05-07,160.00,130.00,0.00,CO-197 missing authorization
+Priya Nandakumar,Northstar Health,97153,2026-05-04,120.00,95.00,0.00,CO-197 missing authorization
+Priya Nandakumar,Northstar Health,97153,2026-05-07,120.00,95.00,0.00,CO-197 missing authorization
+Priya Nandakumar,Northstar Health,97153,2026-05-08,120.00,95.00,0.00,CO-197 missing authorization
+Sofia Reyes,Northstar Health,97153,2026-05-05,120.00,95.00,0.00,CO-197 missing authorization
+Sofia Reyes,Northstar Health,97155,2026-05-06,160.00,130.00,0.00,CO-197 missing authorization
+Sofia Reyes,Northstar Health,97153,2026-05-08,120.00,95.00,95.00,
+Marcus Delacroix,Summit Care,97153,2026-04-20,120.00,90.00,72.00,
+Marcus Delacroix,Summit Care,97155,2026-04-21,160.00,120.00,96.00,
+Marcus Delacroix,Summit Care,97153,2026-04-22,120.00,90.00,72.00,
+Wen Li-Hartman,Summit Care,97153,2026-04-23,120.00,90.00,72.00,
+Wen Li-Hartman,Summit Care,97156,2026-04-24,150.00,110.00,88.00,
+Aria Okonkwo,Summit Care,97153,2026-04-25,120.00,90.00,72.00,
+Aria Okonkwo,Summit Care,97153,2026-04-27,120.00,90.00,72.00,
+Diego Fuentes,Evergreen Medicaid,97153,2026-03-10,120.00,80.00,80.00,
+Diego Fuentes,Evergreen Medicaid,97153,2026-03-11,120.00,80.00,80.00,
+Diego Fuentes,Evergreen Medicaid,97155,2026-03-12,160.00,100.00,100.00,
+Tamsin Boyle,Evergreen Medicaid,97153,2026-03-13,120.00,80.00,80.00,
+Tamsin Boyle,Evergreen Medicaid,97153,2026-03-14,120.00,80.00,80.00,
+Rosalind Achebe,Evergreen Medicaid,97153,2026-03-16,120.00,80.00,80.00,
+Kofi Mensah,Harbor Mutual,97153,2026-05-18,120.00,100.00,100.00,
+Kofi Mensah,Harbor Mutual,97155,2026-05-19,160.00,135.00,135.00,
+Kofi Mensah,Harbor Mutual,97153,2026-05-20,120.00,100.00,100.00,
+Yusuf Carrington,Beacon One PPO,97153,2026-05-26,120.00,105.00,105.00,
+Yusuf Carrington,Beacon One PPO,97155,2026-05-27,160.00,140.00,140.00,
+Yusuf Carrington,Beacon One PPO,97156,2026-05-28,150.00,125.00,125.00,

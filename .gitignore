@@ -1,0 +1,12 @@
+# NEVER commit the de-identification crosswalk — it maps surrogate ids back to
+# real patient names. It is local PHI and must never enter version control.
+.phi_crosswalk.json
+*phi_crosswalk*.json
+_demo_crosswalk.json
+
+# Generated reports may contain de-identified data; keep them out of git anyway.
+billing_dashboard_*.html
+
+# Python
+__pycache__/
+*.pyc
